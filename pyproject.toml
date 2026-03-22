@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trueframe"
+version = "0.1.0"
+description = "A high-performance, latency-free RTSP stream reader for real-time AI inference."
+readme = {file = "README.md", content-type = "text/markdown"}
+authors = [{name = "ytcalifax (98w)", email = "hello@98w.eu"}]
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE.md"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Topic :: Multimedia :: Video :: Capture",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["rtsp", "opencv", "streaming", "computer-vision", "yolo", "latency-free"]
+dependencies = [
+    "numpy>=1.26.0",
+    "opencv-python>=4.8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/ytcalifax/trueframe"
+Repository = "https://github.com/ytcalifax/trueframe.git"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["trueframe*"]
+exclude = ["*__pycache__*", "tests*"]
